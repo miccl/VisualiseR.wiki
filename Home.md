@@ -1,5 +1,7 @@
 Welcome to the VisualiseR wiki!
 
+The following scenarios are implemented in the application.
+
 ## Presentation
 The user is placed into a realistic presentation room and can conduct a presentation. Firstly, the user needs to choose his slides on his mobile device. 
 Then he is placed in the room behind a lectern where his slides are placed (see figure 1). In front of him is the grandstand, where other users which join the presentation are placed (see figure 2). He can navigate through the slides, can use a laser pointer or can show all his slides (see figure 3).
