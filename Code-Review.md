@@ -1,4 +1,3 @@
-# Code Review
 Firstly, the user needs to choose his code fragment.
 Then he is placed in the room.
 In Front is the current code fragment (see figure 4).
